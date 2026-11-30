@@ -6,8 +6,8 @@ project = 'DecentSampler'
 copyright = '2026, David Hilowitz'
 author = 'David Hilowitz'
 
-release = '1.43.3'
-version = '1.43.3'
+release = '1.44.0'
+version = '1.44.0'
 
 # -- General configuration
 
