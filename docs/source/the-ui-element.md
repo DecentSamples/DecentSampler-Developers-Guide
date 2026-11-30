@@ -148,6 +148,7 @@ The `<label>` element allows you to place a static block of text into yoru user 
 - **`textSize`** (optional): A font size for the text label. Default: 12
 - **`outlineColor`** (optional): An 8 digit hex color for an outline drawn around the letters, which keeps text readable over a detailed background image. On its own it gives a 1 pixel outline. Requires version 1.33.0 or later.
 - **`outlineWidth`** (optional): How far, in pixels, the outline extends outside the letters. On its own the outline is black. Requires version 1.33.0 or later.
+- **`bold`** (optional): Set to `true` to make the label's text bold, for example to set section headings such as "Effects" apart from the other labels. Default: `false`. Requires version 1.45.0 or later.
 - **`width`** (required): The width in pixels of the label.
 - **`height`** (required): The height in pixels of the label.
 - **`vAlign`** (optional): The vertical alignment of the text within the box described by the width and height attributes. Valid values: `top`,`bottom`, `center`. Default is `center`.
